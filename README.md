@@ -101,10 +101,5 @@ Backend will run on [http://localhost:3001](http://localhost:3001)
 
 ---
 
-## 📜 License
-
-This project is licensed under the MIT License.
-
----
 
 ✨ Built with React, Node.js, and Python to bring finance and tech together.
